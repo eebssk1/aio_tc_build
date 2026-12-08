@@ -218,9 +218,9 @@ jobs:
         uses: msys2/setup-msys2@v2
         with:
           msystem: MSYS
-          install: mingw-w64-ucrt-x86_64-toolchain mingw-w64-x86_64-toolchain python git gmp-devel mpfr-devel mpc-devel isl-devel zlib-devel libzstd-devel bison flex diffutils make
+          install: mingw-w64-ucrt-x86_64-toolchain mingw-w64-x86_64-toolchain python git gmp-devel mpfr-devel mpc-devel isl-devel zlib-devel libzstd-devel bison flex diffutils make mingw-w64-ucrt-x86_64-pkgconf mingw-w64-x86_64-pkgconf
           update: true
-          release: false
+          release: true
       - run: git config --global core.autocrlf input
       - name: checkout
         uses: actions/checkout@v4
