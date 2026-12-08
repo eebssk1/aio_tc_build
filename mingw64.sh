@@ -12,7 +12,7 @@ TAC=skylake
 if [ "x$1" = "xlegacy" ]; then
 CFIX=_legacy
 CFIX2=-legacy
-TAC=westmere
+TAC=sandybridge
 MLIB=0
 fi
 
